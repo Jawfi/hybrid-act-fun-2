@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and experiment outputs for: Fractal-Inspired Hybrid Activation Functions for Controlled Multiscale Neural Learning"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+authors:
+  - family-names: "Al-Jawfi"
+    given-names: "Rashad"
+    affiliation: "Department of Mathematics, Faculty of Sciences and Arts, Najran University"
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
