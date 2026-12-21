@@ -1,0 +1,11 @@
+{
+  "method": "hybrid_fixed",
+  "dataset": "MNIST",
+  "seed": 0,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 18,
+  "selected_validation_loss": 0.0698776244033128,
+  "selected_validation_accuracy_percent": 98.0,
+  "test_evaluated": false
+}
