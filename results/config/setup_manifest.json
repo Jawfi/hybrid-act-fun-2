@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-22T02:13:34.585481+00:00",
+  "stage": "setup_and_dataset_splits",
+  "training_started": false,
+  "test_evaluation_performed": false,
+  "files": [
+    "environment.json",
+    "protocol_config.json",
+    "splits/MNIST_indices.pt",
+    "splits/FashionMNIST_indices.pt"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-11-22T01:55:48.623847+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "numpy": "2.4.6",
+  "cuda_available": false,
+  "torch_cuda_version": null,
+  "cudnn_version": null,
+  "gpu_names": []
+}
