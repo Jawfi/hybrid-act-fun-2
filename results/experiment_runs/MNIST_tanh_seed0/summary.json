@@ -1,0 +1,11 @@
+{
+  "method": "tanh",
+  "dataset": "MNIST",
+  "seed": 0,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 16,
+  "selected_validation_loss": 0.069975570384413,
+  "selected_validation_accuracy_percent": 98.2,
+  "test_evaluated": false
+}
