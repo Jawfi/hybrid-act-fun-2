@@ -1,0 +1,11 @@
+{
+  "method": "relu",
+  "dataset": "MNIST",
+  "seed": 4,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 6,
+  "selected_validation_loss": 0.07199136673659086,
+  "selected_validation_accuracy_percent": 97.87,
+  "test_evaluated": false
+}

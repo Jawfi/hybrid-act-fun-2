@@ -1,0 +1,11 @@
+{
+  "method": "recursive",
+  "dataset": "MNIST",
+  "seed": 2,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 4,
+  "selected_validation_loss": 0.08675607946813106,
+  "selected_validation_accuracy_percent": 97.3,
+  "test_evaluated": false
+}
