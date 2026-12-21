@@ -1,0 +1,11 @@
+{
+  "method": "single_learnable",
+  "dataset": "MNIST",
+  "seed": 3,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 15,
+  "selected_validation_loss": 0.07606585288904608,
+  "selected_validation_accuracy_percent": 97.67,
+  "test_evaluated": false
+}
