@@ -1,0 +1,28 @@
+{
+  "activation_derivatives": {
+    "hidden_1": {
+      "count": 262144,
+      "mean_absolute": 0.0882976298246846,
+      "median_absolute": 0.05465860478579998,
+      "p95_absolute": 0.24569486528635023,
+      "maximum_observed_absolute": 0.25
+    },
+    "hidden_2": {
+      "count": 131072,
+      "mean_absolute": 0.1331628405058654,
+      "median_absolute": 0.1303485482931137,
+      "p95_absolute": 0.2476702906191349,
+      "maximum_observed_absolute": 0.25
+    }
+  },
+  "mixing": {},
+  "parameter_gradients": {
+    "affine_1_l2": 0.13748451146779997,
+    "affine_2_l2": 0.10798407465412024,
+    "affine_3_l2": 0.0935018665509348,
+    "full_model_l2": 0.19825526555669348,
+    "diagnostic_loss": 0.02741727977991104,
+    "batch_size": 128,
+    "loss_reduction": "mean"
+  }
+}

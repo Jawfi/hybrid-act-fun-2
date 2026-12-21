@@ -1,0 +1,11 @@
+{
+  "method": "silu",
+  "dataset": "MNIST",
+  "seed": 2,
+  "completed_epochs": 50,
+  "selection_rule": "minimum validation cross-entropy; earliest epoch on ties",
+  "selected_epoch": 6,
+  "selected_validation_loss": 0.07623638003244997,
+  "selected_validation_accuracy_percent": 97.58,
+  "test_evaluated": false
+}
