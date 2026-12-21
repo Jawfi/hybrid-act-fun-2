@@ -1,0 +1,26 @@
+{
+  "dataset": "MNIST",
+  "partition": "official test",
+  "sample_count": 10000,
+  "evaluations": 30,
+  "methods": [
+    "sigmoid",
+    "tanh",
+    "relu",
+    "silu",
+    "hybrid_fixed",
+    "hybrid_learnable"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": "selected_model.pt chosen by validation cross-entropy only",
+  "training_performed": false,
+  "model_selection_after_test": false,
+  "std_definition": "sample standard deviation across five seeds",
+  "torch_version": "2.14.1+cpu"
+}
